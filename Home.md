@@ -30,6 +30,7 @@ Welcome to the regional_checklist wiki!
   * 國家植群資料庫(2003-2008)
   * 林務局永久樣區資料(森林資源調查)
   * 外來種計畫(2010–2012?)
+  * 老山羊的名錄(http://plant.climb.com.tw/modules/mediawiki/index.php/台灣地區植物列表)
 
 * 地理空間資料
   * 保護區系統：政府開放資料
