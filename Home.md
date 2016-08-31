@@ -27,10 +27,15 @@ Welcome to the regional_checklist wiki!
   * [TaiBNET 名錄提供者](http://taibnet.sinica.edu.tw/chi/taibnet_provider.php)
     僅有物種名錄，但沒有任何相關地理資訊
   * NGO 或業餘玩家
-  * 國家植群資料庫(2003-2008)
-  * 林務局永久樣區資料(森林資源調查)
-  * 外來種計畫(2010–2012?)
-  * 老山羊的名錄(http://plant.climb.com.tw/modules/mediawiki/index.php/台灣地區植物列表)
+     * [老山羊的名錄](http://plant.climb.com.tw/modules/mediawiki/index.php/台灣地區植物列表)
+  * 碩博士論文
+  * 國家資料庫
+    * [環保署環境資源資料庫](http://erdb.epa.gov.tw)
+    * 國家植群資料庫(2003-2008) note: 網站已停止
+      * 包含掃描建置的歷史樣區資料
+    * 林務局永久樣區資料(森林資源調查)
+    * 外來種植物計畫(2010–2012?)
+ 
 
 * 地理空間資料
   * 保護區系統：政府開放資料
